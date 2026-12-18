@@ -2,7 +2,7 @@ url: https://github.com/chenlaoer288/dsh-intent-tree
 name: chenlaoer288/dsh-intent-tree
 category: session
 icon: https://raw.githubusercontent.com/chenlaoer288/dsh-intent-tree/main/docs/icon.png
-tarball: https://github.com/chenlaoer288/dsh-intent-tree/releases/download/v0.3.1/dsh-intent-tree-0.3.1.tgz
+tarball: https://github.com/chenlaoer288/dsh-intent-tree/releases/download/v0.4.0/dsh-intent-tree-0.4.0.tgz
 description:
-  en: Turn long sessions into a mainline/side-branch summary tree (horizontal/vertical) with compaction fidelity audit, independent reasoning effort, screen-wide floating window, hideable pill, and Quote recall.
-  zh: 将百轮长会话提炼为横向/竖向主支线原意进程树，支持压缩保真度审计、独立推理强度调节、跨屏独立浮窗、可隐藏浮标、一键全屏与一键引用释放。
+  en: Turn long sessions into a horizontal/vertical mainline & side-branch summary tree with pinned intent anchors, compaction fidelity audit, cross-session handoff pack, context health radar, verbatim turn peek, screen-wide floating window, and Quote recall.
+  zh: 将百轮长会话提炼为横向/竖向主支线原意进程树，支持原意锚点防遗忘守护、压缩保真度审计、一键跨会话交接包、上下文健康雷达、无损原文透视、跨屏独立浮窗与一键引用释放。
